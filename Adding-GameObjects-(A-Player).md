@@ -10,10 +10,8 @@ static void Main(string[] args)
     //Adds the player to the list of GameObjects
     Engine.AddGameObject(player);
 
-    //While the Esc key is not pressed
     do
     {
-        //Run the Main loop of the engine, updating time, game objects and rendering.
         Engine.MainLoop();
     } while (!Input.IsKeyPressed(Key.Escape));
 }
