@@ -1,4 +1,4 @@
-In the Main() Function
+When run this code will create an empty Console Window with set Size and Title
 
 ```C#
 static void Main(string[] args)
