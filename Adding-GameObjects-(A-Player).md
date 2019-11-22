@@ -6,7 +6,7 @@ static void Main(string[] args)
     //Creates a new Player with a set movement speed (5 pixels per second)
     Player player = new Player(5f);
 
-    Engine.Init(48, 24, false, "Cool Game");
+    Engine.Init(48, 24, "Cool Game");
     //Adds the player to the list of GameObjects
     Engine.AddGameObject(player);
 
