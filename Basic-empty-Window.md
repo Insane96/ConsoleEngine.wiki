@@ -3,8 +3,8 @@ When run this code will create an empty Console Window with set Size and Title
 ```C#
 static void Main(string[] args)
 {
-    //Initializes the engine by giving the Window Width and Height, if the cursor should be hidden and the Window Title
-    Engine.Init(48, 24, false, "Cool Game");
+    //Initializes the engine by giving the Window Width and Height and the Window Title
+    Engine.Init(48, 24, "Cool Game");
 
     //While the Esc key is not pressed
     do
